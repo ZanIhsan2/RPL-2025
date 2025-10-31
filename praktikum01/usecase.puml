@@ -1,0 +1,11 @@
+@startuml usecase
+
+    left to right direction
+
+    actor "User" as U
+
+    U --> (Cari Buku)
+    (Cari Buku) --> (Pinjam Buku) : extends
+    (Pinjam Buku) --> (Login) : include
+
+@enduml

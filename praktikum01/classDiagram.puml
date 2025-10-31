@@ -1,0 +1,22 @@
+@startuml classDiagram
+class User {
+    - id_user : int
+    - nama : string
+    - nim : string
+    - password : string
+    + Login()
+    + cariBuku()
+    + pinjamBuku()
+}
+
+class Buku {
+    - id_buku : int
+    - judul : string
+    - penulis : string
+    - status : string
+    + tampilBuku()
+}
+
+User "1" --> "0..*" Buku : pinjam 
+
+@enduml
